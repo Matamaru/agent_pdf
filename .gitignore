@@ -10,3 +10,12 @@ htmlcov/
 dist/
 build/
 .DS_Store
+
+# Added by cleanup
+*$py.class
+.eggs/
+venv/
+env/
+.env
+.vscode/
+.idea/

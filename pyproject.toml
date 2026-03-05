@@ -26,6 +26,7 @@ agent-pdf = "agent_pdf.cli:main"
 [project.optional-dependencies]
 dev = [
   "pytest>=8.0",
+  "ruff>=0.3.0",
 ]
 
 [tool.setuptools]
